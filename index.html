@@ -1,0 +1,605 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alhazem | Egypt's Leading Enterprise Hardware, POS & Ubiquiti Store</title>
+  <meta name="description" content="Shop official Ubiquiti UniFi networking, Xprinter POS receipt printers, Ricoh & Fujitsu document scanners, and APC Smart UPS backups with free fast delivery across Egypt."/>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png"/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <!-- 3D & Animation Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ── 1. OFFICIAL ALHAZEM AMAZON-GRADE HEADER ── -->
+  <header class="top-header">
+    <div class="header-main">
+      
+      <!-- Brand Logo (Official Image) -->
+      <a href="#" class="header-logo" title="Alhazem Official Store">
+        <img src="logo.png" alt="alhazem" class="brand-logo-img"/>
+      </a>
+
+      <!-- Deliver Location -->
+      <div class="deliver-box">
+        <i class="fa fa-map-marker-alt"></i>
+        <div>
+          <div class="deliver-top">Deliver to</div>
+          <div class="deliver-bot">Cairo, Egypt 🇪🇬</div>
+        </div>
+      </div>
+
+      <!-- Mega Search Bar -->
+      <form class="header-search" id="header-search-form">
+        <select class="search-cat-dropdown" id="header-search-category">
+          <option value="all">All 360+ Products</option>
+          <option value="POS">POS & Barcode Printers</option>
+          <option value="Networking">Ubiquiti Networking</option>
+          <option value="Scanners">High-Speed Scanners</option>
+          <option value="UPS">APC Power UPS</option>
+          <option value="Printers">Laser Printers</option>
+          <option value="PC Accessories">PC Components</option>
+        </select>
+        <input type="text" class="search-input-field" id="header-search-input" placeholder="Search across 364 products (e.g. Ubiquiti, Xprinter, Ricoh, APC, Pantum)..."/>
+        <button type="submit" class="search-submit-btn" title="Search">
+          <i class="fa fa-search"></i>
+        </button>
+      </form>
+
+      <!-- Currency Switcher (EGP / USD) -->
+      <div class="lang-currency-box" id="header-currency-toggle" title="Switch Currency (EGP / USD)">
+        <span style="font-size:1.1rem;">🇪🇬</span>
+        <span id="currency-display-tag">EGP</span>
+        <i class="fa fa-caret-down" style="font-size:0.75rem; color:#aaa;"></i>
+      </div>
+
+      <!-- Account & Lists -->
+      <div class="header-action-item">
+        <div class="action-top">Hello, Sign in</div>
+        <div class="action-bot">Account & Lists <i class="fa fa-caret-down" style="font-size:0.75rem;"></i></div>
+      </div>
+
+      <!-- Returns & Orders -->
+      <div class="header-action-item">
+        <div class="action-top">Returns</div>
+        <div class="action-bot">& Corporate Orders</div>
+      </div>
+
+      <!-- Cart Button -->
+      <div class="header-cart-btn" id="header-cart-trigger">
+        <div class="cart-icon-wrap">
+          <i class="fa fa-shopping-cart"></i>
+          <span class="cart-count" id="header-cart-count">0</span>
+        </div>
+        <div class="cart-label">Cart</div>
+      </div>
+
+    </div>
+
+    <!-- ── SUB-NAVBAR ── -->
+    <nav class="sub-nav">
+      <div class="sub-nav-wrap">
+        <a href="#all-departments" class="sub-nav-link" style="font-weight:800;">
+          <i class="fa fa-bars"></i> All Categories (364 Items)
+        </a>
+        <a href="#deals-section" class="sub-nav-link highlight">
+          <i class="fa fa-bolt"></i> Today's Deals
+        </a>
+        <a href="#pos-section" class="sub-nav-link">POS & Thermal Printers</a>
+        <a href="#networking-section" class="sub-nav-link">Ubiquiti Networking</a>
+        <a href="#scanners-section" class="sub-nav-link">Document Scanners</a>
+        <a href="#ups-section" class="sub-nav-link">APC Power Backups</a>
+        <a href="#printers-section" class="sub-nav-link">Laser Printers</a>
+        <a href="#b2b-builder-section" class="sub-nav-link">B2B Corporate Quotation</a>
+        <a href="https://alhazemtech.odoo.com/shop" target="_blank" class="sub-nav-link">Official Odoo Store</a>
+        <a href="https://wa.me/201000000000" target="_blank" class="sub-nav-link" style="color:#25d366;">
+          <i class="fab fa-whatsapp"></i> WhatsApp Sales
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ── 2. HERO BANNER & 3D INTERACTIVE HUB ── -->
+  <div class="hero-wrapper" style="margin-top: 1.2rem;">
+    <div class="hero-slider-container">
+      <div class="hero-banner-content">
+        <div class="hero-deal-pill">
+          <i class="fa fa-fire"></i> OFFICIAL DISTRIBUTOR IN EGYPT
+        </div>
+        <h1 class="hero-heading">
+          Smart Business <span>Hardware & POS</span> Solutions
+        </h1>
+        <p class="hero-subtext">
+          Direct stock from Ubiquiti UniFi, Xprinter, Ricoh, Fujitsu, and APC Smart UPS. Instant next-day delivery across Egypt with official 2-year tax invoice warranty.
+        </p>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <a href="#deals-section" class="hero-cta-btn">
+            <span>Shop Flash Deals</span>
+            <i class="fa fa-arrow-right"></i>
+          </a>
+          <a href="#b2b-builder-section" class="hero-cta-btn" style="background:#fff; color:#0038b8;">
+            <span>B2B Quotation</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3D Interactive Server Stage -->
+            <!-- 3D Interactive Hero Product Stage -->
+      <div class="hero-3d-interactive-box" id="hero-3d-interactive-box">
+        <div class="hero-product-image-card" id="hero-product-card">
+          <img src="hero_product.jpg" alt="4K UHD Display and Gaming Hardware" class="hero-product-img"/>
+          <div class="hero-3d-tag">
+            <i class="fa fa-desktop"></i> 4K UHD Pro Gaming & Enterprise Hardware
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <!-- ── 3. AMAZON 4-CARD CATEGORY GRID ── -->
+  <div class="cards-overlay-grid" id="all-departments">
+    
+    <!-- Box 1: POS Hardware -->
+    <div class="amazon-box-card">
+      <h3 class="box-card-title">POS & Cashier Printers</h3>
+      <div class="box-card-2x2">
+        <div class="box-sub-item" onclick="window.store.openModal(1)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/14743/image_1024/Xprinter%20XP-T80Q%203%20inch%20Thermal%20POS%20Barcode%20Receipt%20Printer%20USB%20Ethernet?unique=a5894a4" alt="Xprinter T80Q"/>
+          <span>Xprinter T80Q</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(2)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/8437/image_1024/%5B24010200231%5D%20Xprinter%20XP-C260M%203%20inch%20Thermal%20POS%20Receipt%20Printer%20USB%20LAN?unique=a5894a4" alt="Xprinter C260M"/>
+          <span>Xprinter C260M</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(3)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/14421/image_1024/%5BSRP-330IIISK-STD%5D%20BIXOLON%20SRP-330IIISK-STD%203%20inch%20Thermal%20POS%20Barcode%20Receipt%20Printer%20USB%20Serial%20Ethernet?unique=a5894a4" alt="Bixolon"/>
+          <span>Bixolon 3" POS</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(4)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/14223/image_1024/STAR%20TSP100III%203%20inch%20Thermal%20POS%20Barcode%20Receipt%20Printer%20USB%20Wireless?unique=a5894a4" alt="Star"/>
+          <span>STAR Wireless</span>
+        </div>
+      </div>
+      <a href="#pos-section" class="box-card-link">See all POS printers &rarr;</a>
+    </div>
+
+    <!-- Box 2: Enterprise Networking -->
+    <div class="amazon-box-card">
+      <h3 class="box-card-title">Ubiquiti 10G Networking</h3>
+      <div class="box-card-2x2">
+        <div class="box-sub-item" onclick="window.store.openModal(5)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/17840/image_1024/%5BUDM-Pro%5D%20Ubiquiti%20UniFi%20Dream%20Machine%20Pro%20Enterprise%20Network%20Appliance?unique=d2d3692" alt="UDM Pro"/>
+          <span>UniFi UDM-Pro</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(6)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/17843/image_1024/%5BUSWPro-24-POE%5D%20Ubiquiti%20UniFi%2024%20Port%20PoE%20Pro%20Switch?unique=cfeb7f4" alt="Switch 24"/>
+          <span>24 Port PoE Pro</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(8)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/17839/image_1024/%5BU7-Lite%5D%20UBIQUITI%20UniFi%20U7%20Lite%20Access%20Point%20WiFi%207?unique=36bd91c" alt="WiFi 7"/>
+          <span>UniFi WiFi 7 AP</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(9)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/14024/image_1024/%5BNS-5AC%5D%20Ubiquiti%20Unifi%20airMAX%20NanoStation%205AC?unique=3ab2b21" alt="NanoStation"/>
+          <span>NanoStation 5AC</span>
+        </div>
+      </div>
+      <a href="#networking-section" class="box-card-link">Explore Ubiquiti gear &rarr;</a>
+    </div>
+
+    <!-- Box 3: Document Scanners -->
+    <div class="amazon-box-card">
+      <h3 class="box-card-title">High-Speed Scanners</h3>
+      <div class="box-card-2x2">
+        <div class="box-sub-item" onclick="window.store.openModal(10)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/15657/image_1024/Ricoh%20fi-8150%20High-Speed%20Duplex%20Document%20Scanner%20with%20ADF%2090%20ppm?unique=a5894a4" alt="Ricoh"/>
+          <span>Ricoh fi-8150 90ppm</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(11)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/15655/image_1024/Fujitsu%20fi-8190%20High-Speed%20Document%20Scanner%20%E2%80%93%20Duplex%2C%20ADF%2C%2090ppm%2C%20USB?unique=a5894a4" alt="Fujitsu"/>
+          <span>Fujitsu fi-8190</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(12)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/15661/image_1024/CZUR%20ET16%20Plus%20Overhead%20Book%20Scanner%2016MP%20Camera%2C%20A3%20Size%20OCR%20Auto%20Page%20Flattening%20USB?unique=a5894a4" alt="CZUR"/>
+          <span>CZUR Overhead</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(13)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/7396/image_1024/%5BFI-65F%5D%20Fujitsu%20fi-65F%20Compact%20Flatbed%20Document%20Scanner%20%E2%80%93%20ID%20Card%20%26%20Passport%20Front-Office%20Scanner?unique=a5894a4" alt="Flatbed"/>
+          <span>Fujitsu Passport</span>
+        </div>
+      </div>
+      <a href="#scanners-section" class="box-card-link">View all scanners &rarr;</a>
+    </div>
+
+    <!-- Box 4: Power UPS -->
+    <div class="amazon-box-card">
+      <h3 class="box-card-title">APC Smart Power UPS</h3>
+      <div class="box-card-2x2">
+        <div class="box-sub-item" onclick="window.store.openModal(14)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/8004/image_1024/%5BBX2200MI-GR%5D%20APC%20BX2200MI-GR%202200VA%20Tower%20UPS%20with%20AVR?unique=a5894a4" alt="APC 2200"/>
+          <span>APC 2200VA Tower</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(15)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/17449/image_1024/%5BSRV6KRILRK%5D%20APC%20Easy%20SRV6KRILRK%20UPS%20On-Line%206kVA-6kW%20Rackmount%205U%20230V%20Hard%20wire%203-wire%28P%2BN%2BE%29%20outlet%20Intelligent%20Card%20Slot%20LCD%20Extended%20Runtime%20W-%20rail%20kit?unique=a5894a4" alt="APC 6kVA"/>
+          <span>APC 6kVA On-Line</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(16)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/17447/image_1024/%5BSRV3KI%5D%20APC%20Easy%20SRV3KI%20UPS%20On-Line%203kVA-2400W%20Tower%20230V%206x%20IEC%20C13%20%201x%20IEC%20C19%20outlets%20Intelligent%20Card%20Slot%20LCD?unique=d64cbbe" alt="APC 3kVA"/>
+          <span>APC 3kVA Pure Sine</span>
+        </div>
+        <div class="box-sub-item" onclick="window.store.openModal(17)">
+          <img src="https://alhazemtech.odoo.com/web/image/product.product/7993/image_1024/%5BBVX700LUI-GR%5D%20APC%20BVX700LUI-GR%20700VA%20Tower%20UPS%20with%20AVR?unique=a5894a4" alt="APC 700"/>
+          <span>APC 700VA Backup</span>
+        </div>
+      </div>
+      <a href="#ups-section" class="box-card-link">See all UPS units &rarr;</a>
+    </div>
+
+  </div>
+
+  <!-- ── 4. TRUST & BENEFIT BAR ── -->
+  <div class="trust-bar">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <i class="fa fa-truck-fast trust-icon"></i>
+        <div>
+          <div class="trust-title">Free Express Shipping</div>
+          <div class="trust-desc">For orders over 2,000 EGP across all Egypt governorates</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fa fa-shield-alt trust-icon"></i>
+        <div>
+          <div class="trust-title">2-Year Official Warranty</div>
+          <div class="trust-desc">100% genuine authorized distributor warranty</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fa fa-undo trust-icon"></i>
+        <div>
+          <div class="trust-title">14-Day Easy Returns</div>
+          <div class="trust-desc">Hassle-free replacement & full money back</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <i class="fa fa-file-invoice-dollar trust-icon"></i>
+        <div>
+          <div class="trust-title">Official Tax Invoices & ValU</div>
+          <div class="trust-desc">VAT registered corporate invoicing & easy installments</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 5. FLASH DEALS ── -->
+  <section class="store-section" id="deals-section">
+    <div class="section-box">
+      <div class="section-box-header">
+        <div class="section-box-title">
+          <span>⚡ Deals of the Day</span>
+          <span class="flash-timer"><i class="fa fa-clock"></i> Ends in <span id="flash-deal-timer">14:35:40</span></span>
+        </div>
+        <a href="#all-departments" style="font-weight:700;">See all deals &rarr;</a>
+      </div>
+
+      <div class="products-scroller" id="deals-products-container">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 6. POS HARDWARE ── -->
+  <section class="store-section" id="pos-section">
+    <div class="section-box">
+      <div class="section-box-header">
+        <div class="section-box-title">
+          <i class="fa fa-receipt" style="color:var(--amazon-orange);"></i>
+          <span>Best Sellers in POS & Thermal Receipt Printers</span>
+        </div>
+        <a href="https://alhazemtech.odoo.com/shop/category/point-of-sale-pos-receipt-printers-203" target="_blank" style="font-weight:700;">Explore POS Catalog &rarr;</a>
+      </div>
+
+      <div class="products-scroller" id="pos-products-container">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 7. UBIQUITI NETWORKING ── -->
+  <section class="store-section" id="networking-section">
+    <div class="section-box">
+      <div class="section-box-header">
+        <div class="section-box-title">
+          <i class="fa fa-network-wired" style="color:var(--alhazem-blue);"></i>
+          <span>Ubiquiti UniFi & 10G Enterprise Networking</span>
+        </div>
+        <a href="https://alhazemtech.odoo.com/shop/category/networking-158" target="_blank" style="font-weight:700;">View All Networking &rarr;</a>
+      </div>
+
+      <div class="products-scroller" id="networking-products-container">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 8. SCANNERS & UPS ── -->
+  <section class="store-section" id="scanners-section">
+    <div class="section-box">
+      <div class="section-box-header">
+        <div class="section-box-title">
+          <i class="fa fa-clone" style="color:#6366f1;"></i>
+          <span>Top Rated High-Speed Document Scanners</span>
+        </div>
+        <a href="https://alhazemtech.odoo.com/shop/category/scanners-164" target="_blank" style="font-weight:700;">All Scanners &rarr;</a>
+      </div>
+
+      <div class="products-scroller" id="scanners-products-container">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <section class="store-section" id="ups-section">
+    <div class="section-box">
+      <div class="section-box-header">
+        <div class="section-box-title">
+          <i class="fa fa-car-battery" style="color:var(--amazon-green);"></i>
+          <span>APC Smart Power & Pure Sine Wave UPS</span>
+        </div>
+        <a href="https://alhazemtech.odoo.com/shop/category/ups-battery-backups-213" target="_blank" style="font-weight:700;">All UPS Systems &rarr;</a>
+      </div>
+
+      <div class="products-scroller" id="ups-products-container">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 9. LASER PRINTERS ── -->
+  <section class="store-section" id="printers-section">
+    <div class="section-box">
+      <div class="section-box-header">
+        <div class="section-box-title">
+          <i class="fa fa-print" style="color:var(--alhazem-blue);"></i>
+          <span>Laser & Multifunction Printers</span>
+        </div>
+        <a href="https://alhazemtech.odoo.com/shop/category/printers-163" target="_blank" style="font-weight:700;">All Printers &rarr;</a>
+      </div>
+
+      <div class="products-scroller" id="printers-products-container">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 10. B2B CORPORATE ESTIMATOR & SOLUTION BUILDER ── -->
+  <section class="store-section" id="b2b-builder-section">
+    <div class="b2b-calc-section">
+      <div class="b2b-calc-grid">
+        <div>
+          <div style="font-family:var(--font-mono); font-size:0.8rem; color:var(--amazon-orange); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:6px;">
+            B2B PROCUREMENT CALCULATOR
+          </div>
+          <h2 style="font-size:2.2rem; font-weight:800; line-height:1.2; margin-bottom:1.5rem;">
+            Instant Corporate Project Estimator
+          </h2>
+
+          <div class="calc-row">
+            <div class="calc-row-title">
+              <h4>POS Cashier Stations (Thermal Printer + Scanner)</h4>
+              <p>Standard 3-inch 260mm/s auto-cutter setup</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <button class="stepper-btn" onclick="window.store.adjustCalc('pos', -1)">-</button>
+              <span style="font-weight:700; min-width:24px; text-align:center;" id="calc-val-pos">2</span>
+              <button class="stepper-btn" onclick="window.store.adjustCalc('pos', 1)">+</button>
+            </div>
+          </div>
+
+          <div class="calc-row">
+            <div class="calc-row-title">
+              <h4>Ubiquiti UniFi Core Gateway (UDM-Pro / 24-PoE)</h4>
+              <p>Enterprise 10G firewall & managed switch</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <button class="stepper-btn" onclick="window.store.adjustCalc('router', -1)">-</button>
+              <span style="font-weight:700; min-width:24px; text-align:center;" id="calc-val-router">1</span>
+              <button class="stepper-btn" onclick="window.store.adjustCalc('router', 1)">+</button>
+            </div>
+          </div>
+
+          <div class="calc-row">
+            <div class="calc-row-title">
+              <h4>APC On-Line Smart UPS (2200VA / 3kVA)</h4>
+              <p>Pure sine wave zero-transfer downtime protection</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <button class="stepper-btn" onclick="window.store.adjustCalc('ups', -1)">-</button>
+              <span style="font-weight:700; min-width:24px; text-align:center;" id="calc-val-ups">1</span>
+              <button class="stepper-btn" onclick="window.store.adjustCalc('ups', 1)">+</button>
+            </div>
+          </div>
+
+          <div class="calc-row">
+            <div class="calc-row-title">
+              <h4>Industrial 90ppm Document Scanners</h4>
+              <p>Ricoh / Fujitsu ADF duplex high-volume imager</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <button class="stepper-btn" onclick="window.store.adjustCalc('scanner', -1)">-</button>
+              <span style="font-weight:700; min-width:24px; text-align:center;" id="calc-val-scanner">1</span>
+              <button class="stepper-btn" onclick="window.store.adjustCalc('scanner', 1)">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-summary-card">
+          <div style="font-size:0.85rem; color:#cbd5e1; text-transform:uppercase; letter-spacing:0.05em;">Estimated Corporate Total</div>
+          <div style="font-size:2.5rem; font-weight:800; color:var(--amazon-orange); margin:1rem 0;" id="calc-total-box">
+            0.00 EGP
+          </div>
+          <p style="font-size:0.85rem; color:#cbd5e1; margin-bottom:1.5rem;">
+            Includes official tax invoice, hardware setup assistance, and 2-year warranty.
+          </p>
+          <button class="hero-cta-btn" style="width:100%; justify-content:center;" onclick="
+            confetti({ particleCount: 100, spread: 70 });
+            window.open('https://wa.me/201000000000?text=' + encodeURIComponent('Hello Alhazem Sales Team, I request a formal corporate quotation for: ' + document.getElementById('calc-total-box').innerText), '_blank');
+          ">
+            <i class="fab fa-whatsapp"></i> Get Formal WhatsApp Quote
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 11. 3D QUICK VIEW HOLOGRAM MODAL ── -->
+  <div class="modal-backdrop" id="product-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" onclick="window.store.closeModal()">
+        <i class="fa fa-times"></i>
+      </button>
+
+      <div class="modal-3d-pane">
+        <canvas id="modal-3d-canvas"></canvas>
+        <div style="font-family:var(--font-mono); font-size:0.75rem; color:var(--amazon-orange); margin-top:1rem;">
+          <i class="fa fa-sync-alt fa-spin"></i> 360° 3D HOLOGRAM INSPECTION
+        </div>
+      </div>
+
+      <div class="modal-info-pane">
+        <span style="font-size:0.8rem; font-weight:700; color:var(--alhazem-blue); text-transform:uppercase;" id="modal-p-brand">BRAND</span>
+        <h3 style="font-size:1.4rem; font-weight:800; margin:0.3rem 0 0.6rem; line-height:1.3;" id="modal-p-name">Product Name</h3>
+        <div style="font-size:0.78rem; color:#64748b;" id="modal-p-sku">SKU: ALH-0001</div>
+
+        <div style="font-size:1.8rem; font-weight:800; color:var(--text-dark); margin:1rem 0;" id="modal-p-price">
+          0.00 EGP
+        </div>
+
+        <div id="modal-p-specs" style="margin-bottom:1.5rem;">
+          <!-- Injected dynamically -->
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:auto;">
+          <button class="hero-cta-btn" style="flex-grow:1; justify-content:center;" id="modal-p-add-cart">
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+          </button>
+          <a href="#" target="_blank" class="btn-quick-3d" style="width:44px; height:44px; font-size:1.2rem; color:#25d366;" id="modal-p-whatsapp" title="WhatsApp Order">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="#" target="_blank" class="btn-quick-3d" style="width:44px; height:44px; font-size:1.2rem;" id="modal-p-odoo-link" title="Open in Odoo Store">
+            <i class="fa fa-external-link-alt"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 12. CART SIDEBAR DRAWER ── -->
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-sidebar-header">
+      <h4 style="font-size:1.1rem; font-weight:700;"><i class="fa fa-shopping-cart"></i> Shopping Cart</h4>
+      <button style="background:transparent; border:none; color:#fff; font-size:1.2rem; cursor:pointer;" id="cart-close-btn">
+        <i class="fa fa-times"></i>
+      </button>
+    </div>
+
+    <div class="cart-sidebar-body" id="cart-sidebar-items">
+      <!-- Injected dynamically -->
+    </div>
+
+    <div class="cart-sidebar-footer">
+      <div style="display:flex; justify-content:space-between; margin-bottom:1rem;">
+        <span style="color:#64748b; font-weight:600;">Subtotal:</span>
+        <strong style="font-size:1.25rem; font-weight:800;" id="cart-sidebar-subtotal">0.00 EGP</strong>
+      </div>
+      <button class="hero-cta-btn" style="width:100%; justify-content:center;" onclick="
+        confetti({ particleCount: 70 });
+        window.open('https://alhazemtech.odoo.com/shop/cart', '_blank');
+      ">
+        <span>Proceed to Checkout</span>
+        <i class="fa fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ── 13. AMAZON FOOTER ── -->
+  <div class="back-to-top" id="back-to-top-btn">
+    Back to top
+  </div>
+
+  <footer class="footer-main">
+    <div class="footer-links-grid">
+      <div class="footer-col">
+        <h4>Get to Know Us</h4>
+        <ul>
+          <li><a href="#">About Alhazem</a></li>
+          <li><a href="#">Corporate Solutions</a></li>
+          <li><a href="#">Official Brand Distribution</a></li>
+          <li><a href="#">Alhazem Tech Hub</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop with Us</h4>
+        <ul>
+          <li><a href="#pos-section">POS & Receipt Printers</a></li>
+          <li><a href="#networking-section">Ubiquiti 10G Network</a></li>
+          <li><a href="#scanners-section">Document Scanners</a></li>
+          <li><a href="#ups-section">APC Smart Power UPS</a></li>
+          <li><a href="#printers-section">Laser Printers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Payment & Invoicing</h4>
+        <ul>
+          <li><a href="#b2b-builder-section">Corporate Tax Invoicing</a></li>
+          <li><a href="#">Cash on Delivery (Egypt)</a></li>
+          <li><a href="#">ValU Installments</a></li>
+          <li><a href="#">Visa / Mastercard / Meeza</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="https://wa.me/201000000000" target="_blank">Direct WhatsApp Helpdesk</a></li>
+          <li><a href="#">Express Shipping Policies</a></li>
+          <li><a href="#">14-Day Returns & Replacements</a></li>
+          <li><a href="#">Official Warranty Portal</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <div style="margin-bottom:0.6rem;">
+      <a href="#" style="color:#ccc; margin:0 10px;">Conditions of Use</a>
+      <a href="#" style="color:#ccc; margin:0 10px;">Privacy Notice</a>
+      <a href="#" style="color:#ccc; margin:0 10px;">Corporate Policies</a>
+    </div>
+    <div>© 2026 alhazem. All rights reserved. Official Authorized Enterprise Distributor in Egypt.</div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="products.js"></script>
+  <script src="three-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
